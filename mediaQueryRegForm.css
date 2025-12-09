@@ -1,0 +1,23 @@
+@media (max-width: 768px) {
+    .form {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .details {
+        grid-column-start: 1;
+        grid-column-end: 2;
+    }
+
+    .conf-password {
+        width: 100%;
+    }
+
+    .btnRegister {
+        font-size: .9rem;
+    }
+
+    .users-data {
+        font-size: .77rem;
+    }
+}

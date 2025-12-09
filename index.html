@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Registration Form</title>
+    <link rel="stylesheet" href="RegistrationForm.css">
+    <link rel="stylesheet" href="mediaQueryRegForm.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- Main Start -->
+    <main class="container">
+        <h1>Registraion</h1>
+        <!-- Form Start -->
+        <form action="" class="form">
+            <!-- Full Name Div Start -->
+            <div class="full-name disflex">
+                <label for="">Full Name</label>
+                <input id="full-name" type="text" placeholder="Enter your name">
+                <p id="err-full-name"></p>
+            </div>
+            <!-- Full Name Div End -->
+            <!-- UserName Div Start -->
+            <div class="username disflex">
+                <label for="">Username</label>
+                <input id="username" type="text" placeholder="Enter your username">
+                <p class="errUserName"></p>
+            </div>
+            <!-- UserName Div End -->
+            <!-- Email Div Start -->
+            <div class="email disflex">
+                <label for="">Email</label>
+                <input id="email" type="email" placeholder="Enter your email">
+                <p class="errEmail"></p>
+            </div>
+            <!-- Email Div End -->
+            <!-- Phone Number Div Start -->
+            <div class="phone-number disflex">
+                <label for="">Phone Number</label>
+                <input id="phoneNumber" type="text" placeholder="Enter your number">
+                <p class="errPhoneNo"></p>
+            </div>
+            <!-- Phone Number Div End -->
+            <!-- Date of Birth Div Start -->
+            <div class="age disflex">
+                <label for="">Date of Birth</label>
+                <input id="date-of-birth" type="date">
+                <p class="errDOB"></p>
+            </div>
+            <!-- Date of Birth Div End -->
+            <!-- Employee Address Div Start -->
+            <div class="emp-address disflex">
+                <label for="">Employee Address</label>
+                <input id="emp-address" type="text" placeholder="Enter employee address">
+                <p class="errempAddress"></p>
+            </div>
+            <!-- Employee Address Div End -->
+            <!-- Employee Salary Div Start -->
+            <div class="emp-salary disflex">
+                <label for="">Employee Salary</label>
+                <input id="emp-salary" type="text" placeholder="Enter employee salary">
+                <p class="errempSalary"></p>
+            </div>
+            <!-- Employee Salary Div End -->
+            <!-- Password Div Start -->
+            <div class="password disflex">
+                <label for="">Password</label>
+                <input id="password" type="password" placeholder="Enter your password">
+                <i class="fa-regular fa-eye pasword"></i>
+                <p class="errPassword"></p>
+            </div>
+            <!-- Password Div End -->
+            <!-- Confirm Password Div Start -->
+            <div class="conf-password disflex">
+                <label for="">Confirm Password</label>
+                <input id="conf-password" type="password" placeholder="Confirm your password">
+                <i class="fa-regular fa-eye conPassword"></i>
+                <p class="errCnfPassword"></p>
+            </div>
+            <!-- Confirm Password Div End -->
+            <!-- Gender Section Div Start -->
+            <div class="gender-section">
+                <label class="title">Gender</label>
+
+                <div class="options">
+                    <label>
+                        <input type="radio" name="gender" value="Male" />
+                        Male
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender" value="Female" />
+                        Female
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender" value="Prefer not to say" />
+                        Prefer not to say
+                    </label>
+                    <p class="errGenderMsg"></p>
+
+                </div>
+            </div>
+            <!-- Gender Section Div End -->
+
+            <!-- Register Button Start -->
+            <div class="register">
+                <button class="btnRegister">Register</button>
+            </div>
+            <!-- Register Button End -->
+            <!-- View Users Data Button Start -->
+            <div class="view-users-data">
+                <button class="users-data"><a href="./viewUsersData.html">View Users Data</a></button>
+            </div>
+            <!-- View Users Data Button End -->
+        </form>
+        <!-- Form End -->
+    </main>
+    <!-- Main End -->
+
+    <script src="RegistrationForm.js"></script>
+</body>
+
+</html>

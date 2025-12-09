@@ -1,0 +1,121 @@
+{
+  "Employee": [
+    {
+      "fullname": "Ali Hassan",
+      "userName": "Hassan322",
+      "email": "Hassan342@gmail.com",
+      "phoneNumber": "43542312312",
+      "DOB": "2025-11-12",
+      "empaddress": "Karachi",
+      "gender": "Male",
+      "empsalary": "232312",
+      "password": "Ali@2111",
+      "confPassword": "Ali@2111",
+      "id": "dc30"
+    },
+    {
+      "fullname": "Muzamil Hussain",
+      "userName": "Hussain0305",
+      "email": "usman343U@gmail.com",
+      "phoneNumber": "34340452333",
+      "DOB": "2025-11-11",
+      "empaddress": "73/NP",
+      "gender": "Male",
+      "empsalary": "600000",
+      "password": "Hussain0305@",
+      "confPassword": "Hussain0305@",
+      "id": "dc4f"
+    },
+    {
+      "fullname": "Ali Hussain",
+      "userName": "Zain",
+      "email": "usman343U@gmail.com",
+      "phoneNumber": "3434045233",
+      "DOB": "2025-11-14",
+      "empaddress": "73/N",
+      "gender": "Female",
+      "empsalary": "60000",
+      "password": "Hussain0305@",
+      "confPassword": "Hussain0305@",
+      "id": "46a5"
+    },
+    {
+      "fullname": "Wer Aerrew",
+      "userName": "dsfsdewew",
+      "email": "rwer2342WQE@gmail.com",
+      "phoneNumber": "03053746772",
+      "DOB": "2025-11-12",
+      "empaddress": "HOuse# 5, Gulshan Usman",
+      "gender": "Prefer not to say",
+      "empsalary": "Hussain0305",
+      "password": "Hussain0305@",
+      "confPassword": "return false;",
+      "id": "57d5"
+    },
+    {
+      "fullname": "Wqw Qew",
+      "userName": "Eddew3242",
+      "email": "rwer2342WQE@gmail.com",
+      "phoneNumber": "3053746772",
+      "DOB": "2025-11-12",
+      "empaddress": "HOuse# 5, Gulshan Usman",
+      "gender": "Prefer not to say",
+      "empsalary": "werew",
+      "password": "Hussain0305@",
+      "confPassword": "Hussain0305@",
+      "id": "f3bc"
+    },
+    {
+      "fullname": "Hassan Ali",
+      "userName": "Hassan321",
+      "email": "Hassan32@gmail.com",
+      "phoneNumber": "423454657657",
+      "DOB": "2025-12-02",
+      "empaddress": "Gulshan Usman Mudder bari",
+      "gender": "Male",
+      "empsalary": "3432432",
+      "password": "Ali@54321",
+      "confPassword": "Ali@54321",
+      "id": "8cfc"
+    },
+    {
+      "fullname": "Ali Hussain",
+      "userName": "Hussain222",
+      "email": "Hussain222@gmail.com",
+      "phoneNumber": "435436435",
+      "DOB": "2025-12-01",
+      "empaddress": "Lahore",
+      "gender": "Male",
+      "empsalary": "2000",
+      "password": "Hussain0305@",
+      "confPassword": "Hussain0305@",
+      "id": "e07f"
+    },
+    {
+      "fullname": "Ali Ahmed",
+      "userName": "E343ew",
+      "email": "mHuzamilh552@gmail.com",
+      "phoneNumber": "3534543534",
+      "DOB": "2025-12-06",
+      "empaddress": "RYK",
+      "gender": "Prefer not to say",
+      "empsalary": "33333",
+      "password": "",
+      "confPassword": "",
+      "id": "3578"
+    },
+    {
+      "id": "5efe",
+      "fullname": "Muzamil Hussain",
+      "userName": "Hussain0305",
+      "email": "muzamilH552@gmail.com",
+      "phoneNumber": "3034435404",
+      "DOB": "2025-12-04",
+      "empaddress": "RYK",
+      "gender": "Male",
+      "empsalary": "70000",
+      "password": "Hussain0305@",
+      "confPassword": "Hussain0305@"
+    }
+  ]
+}
